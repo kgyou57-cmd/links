@@ -39,24 +39,24 @@ footer{text-align:center;font-size:12px;color:#8a93a8;margin-top:40px}
 </style></head><body><div class="wrap">
 <header><img src="../img/${c.img}" alt="${c.name}"><h1>${c.name}</h1><p class="intro">${c.intro}</p><nav class="sns">${sns}</nav></header>
 <section class="main">${main}</section>
-<h2>${c.listTitle}</h2><p class="disc">${DISC}<br>가격은 12월 7일 기준이며 할인·품절에 따라 달라질 수 있어요.</p>
+<h2>${c.listTitle}</h2><p class="disc">${DISC}<br>가격은 등록일(12월 7~9일) 기준이며 할인·품절에 따라 달라질 수 있어요.</p>
 <section>${items}</section>
 <footer>© ${c.name}</footer>
 </div></body></html>`;
 }
 const cp = (k) => 'https://link.coupang.com/a/' + k;
-const life = { name: '생활정보zip', img: 'life.png', bg: '#FFF4D6', accent: '#FFD23F', btnText: '#1f2a44', soft: '#FFF4D6', more: '#d49a00',
-  intro: '매일 쓰는 물건 속 숨은 이야기와 생활 꿀팁을 짧고 쉽게 알려드려요',
-  sns: [['📷 인스타그램', 'https://www.instagram.com/n_nabi.zip'], ['▶️ 유튜브', 'https://www.youtube.com/@lifezip_info'], ['🎵 틱톡', 'https://www.tiktok.com/@nnabi0'], ['🧵 스레드', 'https://www.threads.net/@n_nabi.zip']],
-  main: [['📝 생활정보 블로그', '보일러·가전 에러코드, 겨울 살림 정보', 'https://blog.naver.com/beautiful9716'], ['▶️ 1분 생활정보 영상', '물건 속 숨은 이야기 쇼츠', 'https://www.youtube.com/@lifezip_info']],
+const life = { name: '너가 모르는 이야기', img: 'story.png', bg: '#FFF8DC', accent: '#1f1f1f', btnText: '#FFD23F', soft: '#FFF3C4', more: '#c99700',
+  intro: '늘 쓰던 물건·음식에 숨은 진짜 이야기를 1분으로 풀어 드려요',
+  sns: [['▶️ 유튜브', 'https://www.youtube.com/@lifezip_info'], ['📷 인스타그램', 'https://www.instagram.com/n_nabi.zip'], ['🎵 틱톡', 'https://www.tiktok.com/@nnabi0']],
+  main: [['▶️ 1분 이야기 쇼츠 보러 가기', '물건 속 숨은 반전 이야기', 'https://www.youtube.com/@lifezip_info']],
   listTitle: '🛒 영상 속 그 제품',
-  items: [['🚪', '문풍지 20m', cp('i9rEIAPrxs'), '히트키퍼'], ['💧', '초음파 가습기', cp('i7OFLUF1DE'), '듀플렉스'], ['🔥', '타이머 라디에이터 9핀', cp('i59ILPbAOa'), '한양'], ['🪟', '3중 단열 뽁뽁이', cp('i4uCLecrzE'), '뽁순이'], ['⛺', '침대 난방텐트', cp('i0HQql9EpE'), ''], ['🎄', '크리스마스 트리', cp('i0Huvvv0g0'), ''], ['🐱', '고양이 자동 사냥 장난감', cp('i0CfuA8TpQ'), '']] };
+  items: [['🧤', '마미손 고무장갑 5개', cp('jkAWqnVQaa'), '고무장갑 편'], ['☕', '테팔 스텐 텀블러 450ml', cp('jkAA2bkeVo'), '보온병 편'], ['🫧', '리스테린 구강청결제 1L', cp('jkATucCzgO'), '가글 편'], ['☂️', '장우산', cp('jkADX25PWe'), '우산 편'], ['🍭', '솜사탕 기계', cp('jkAFqQCPhQ'), '솜사탕 편'], ['🎨', '아이클레이 10색 세트', cp('jkAGURaIgv'), '점토 편'], ['📝', '3M 포스트잇 20패드', cp('jkAIoydzsy'), '포스트잇 편'], ['🤧', '크리넥스 각티슈 12개', cp('jkAJRrv3sa'), '크리넥스 편'], ['💡', '앵두전구 100구', cp('jkAUWMCkp2'), '트리 전구 편'], ['💌', '크리스마스카드', cp('jkAMOSlKcm'), '크리스마스카드 편'], ['❄️', '스노우볼', cp('jkAOkbQF52'), '스노우볼 편'], ['🎧', '방한 귀마개', cp('jkAPPkRELQ'), '귀마개 편'], ['💄', '챕스틱 립밤', cp('jkARkcWdGu'), '챕스틱 편']] };
 const yozm = { name: '요즘꿀템', img: 'yozm.png', bg: '#FFF1EC', accent: '#FF7A59', btnText: '#ffffff', soft: '#FFE6DD', more: '#e8603f',
   intro: '그 맛, 그 꿀템! 영상에 나온 제품을 한곳에 모았어요',
   sns: [['▶️ 유튜브', 'https://www.youtube.com/@yozm_kkultem']],
   main: [['▶️ 요즘꿀템 쇼츠 보러 가기', '레시피 유출·꿀템 이야기', 'https://www.youtube.com/@yozm_kkultem']],
   listTitle: '🛒 영상 속 그 제품',
-  items: [['🍗', '크리스피 순살치킨', cp('jcLY51rUJM'), '크리스마스 편'], ['🍌', '바나나맛우유 6개', cp('jcLXPjVsuO'), '바나나맛우유 편'], ['🍫', '토블론 밀크 초콜릿', cp('jcLWwBajbU'), '토블론 편'], ['🍪', '오레오 화이트 600g', cp('jcLVgeq9WS'), '오레오 편'], ['🥔', '프링글스 오리지날 6개', cp('jcLTZhnxMi'), '프링글스 편'], ['🍟', '슈스트링 감자튀김 2kg', cp('jcLSIFCUqy'), '감자튀김 편'], ['🍈', '메로나', cp('jcLRr0cyrY'), '메로나 편'], ['🌶️', '불닭볶음면 5개', cp('jcLQbH3uRo'), '불닭 편'], ['🥄', '누텔라 368.5g', cp('jcLOUk3hMi'), '누텔라 편'], ['🍫', '킷캣 오리지널', cp('jcLNEIB0wu'), '킷캣 편'], ['🍗', '치킨너겟 1kg', cp('jcLMoQGXfM'), '맥너겟 편'], ['🍪', '초코칩 쿠키', cp('jcszdWB3PU'), ''], ['🧁', '잉글리시 머핀', cp('jcsADSX6C4'), ''], ['🍩', '시나몬 츄러스', cp('jcssygl44i'), ''], ['🧆', '이케아 냉동 미트볼', cp('jcsBYwoP5E'), ''], ['🥤', '제로 콜라 30개', cp('jcsvj9MqqG'), ''], ['🍔', '버거 패티', cp('jcswTRicto'), ''], ['🍗', '치킨 패티', cp('jcle7rWzdY'), ''], ['🐱', '고양이 자동 사냥 장난감', cp('i0CfuA8TpQ'), ''], ['🎄', '크리스마스 트리', cp('i0Huvvv0g0'), '']] };
+  items: [['🍗', '크리스피 순살치킨', cp('jcLY51rUJM'), '크리스마스 편'], ['🍌', '바나나맛우유 6개', cp('jcLXPjVsuO'), '바나나맛우유 편'], ['🍫', '토블론 밀크 초콜릿', cp('jcLWwBajbU'), '토블론 편'], ['🍪', '오레오 화이트 600g', cp('jcLVgeq9WS'), '오레오 편'], ['🥔', '프링글스 오리지날 6개', cp('jcLTZhnxMi'), '프링글스 편'], ['🍟', '슈스트링 감자튀김 2kg', cp('jcLSIFCUqy'), '감자튀김 편'], ['🍈', '메로나', cp('jcLRr0cyrY'), '메로나 편'], ['🌶️', '불닭볶음면 5개', cp('jcLQbH3uRo'), '불닭 편'], ['🥄', '누텔라 368.5g', cp('jcLOUk3hMi'), '누텔라 편'], ['🍫', '킷캣 오리지널', cp('jcLNEIB0wu'), '킷캣 편'], ['🍗', '치킨너겟 1kg', cp('jcLMoQGXfM'), '맥너겟 편'], ['🍪', '초코칩 쿠키', cp('jcszdWB3PU'), ''], ['🧁', '잉글리시 머핀', cp('jcsADSX6C4'), ''], ['🍩', '시나몬 츄러스', cp('jcssygl44i'), ''], ['🧆', '이케아 냉동 미트볼', cp('jcsBYwoP5E'), ''], ['🥤', '제로 콜라 30개', cp('jcsvj9MqqG'), ''], ['🍔', '버거 패티', cp('jcswTRicto'), ''], ['🍗', '치킨 패티', cp('jcle7rWzdY'), '']] };
 const D = __dirname;
 fs.writeFileSync(path.join(D, 'life/index.html'), page(life));
 fs.writeFileSync(path.join(D, 'yozm/index.html'), page(yozm));
